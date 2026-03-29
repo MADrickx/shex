@@ -4,5 +4,5 @@ zig-out/
 # Local secrets / env copies (keep .env.example committed)
 .env
 .cursor/
-*.md
 build.zig.zon
+/doc
